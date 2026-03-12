@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "website-intelligence-api",
+  "title": "Website Tech Detector & SEO Analyzer - BuiltWith Alt",
+  "description": "Detect any website's technology stack, CMS, frameworks, analytics, hosting. Get SEO scores and URL metadata. Fast BuiltWith alternative.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "categories": ["DEVELOPER_TOOLS", "SEO_TOOLS"],
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md"
+}

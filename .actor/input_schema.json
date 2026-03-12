@@ -1,0 +1,23 @@
+{
+  "title": "Website Intelligence API",
+  "description": "Detect website tech stack, get SEO analysis, extract URL metadata. BuiltWith alternative.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Website URL",
+      "type": "string",
+      "description": "URL to analyze (e.g., stripe.com)",
+      "editor": "textfield"
+    },
+    "mode": {
+      "title": "Analysis Mode",
+      "type": "string",
+      "description": "What to analyze: 'detect' for tech stack, 'seo' for SEO analysis, 'metadata' for URL metadata, 'all' for everything",
+      "default": "all",
+      "enum": ["detect", "seo", "metadata", "all"],
+      "editor": "select"
+    }
+  },
+  "required": ["url"]
+}
